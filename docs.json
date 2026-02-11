@@ -1,0 +1,50 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "willow",
+  "name": "Oakminder",
+  "logo": {
+    "light": "/images/logo.png",
+    "dark": "/images/logo.png",
+    "href": "https://oakminder.com"
+  },
+  "favicon": "/images/favicon.png",
+  "colors": {
+    "primary": "#79B33B",
+    "light": "#79B33B",
+    "dark": "#5A8A2A"
+  },
+  "navigation": {
+    "pages": [
+      "introduction",
+      "getting-started"
+    ],
+    "groups": [
+      {
+        "group": "Support",
+        "pages": [
+          "support/faq"
+        ]
+      },
+      {
+        "group": "Legal",
+        "pages": [
+          "legal/terms",
+          "legal/privacy"
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/terms",
+      "destination": "/legal/terms"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/legal/privacy"
+    }
+  ],
+  "seo": {
+    "indexing": "navigable"
+  }
+}
